@@ -1,0 +1,10 @@
+xinlu010:
+  bbox:
+  - 320
+  - 370
+  - 373
+  - 410
+  torso: false
+xinlu011:
+  bbox: []
+  torso: true

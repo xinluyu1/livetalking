@@ -1,0 +1,6 @@
+feature_dim: 512
+vertice_dim: 15069
+motion_dim: 53
+dataset: paii
+device: cuda:0
+smooth: true

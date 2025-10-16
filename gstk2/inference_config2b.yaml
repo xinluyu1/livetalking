@@ -1,0 +1,42 @@
+# Iterations of the GS model checkpoint
+# iteration: 10000
+a2m_config_fn: ./gstk2/config/config_a2m.yaml
+m2v_config_fn: ./gstk2/config/config_blendshapes.yaml
+# batch size used for GS model rendering. Can increase it as needed
+batch_size: 1
+# video FPS
+video_fps: 25
+# target audio sampling rate
+audio_sample_rate: 16000
+# GPU id (used by DeepSpeech audio feature extractor)
+gpu_id: 0
+# Duration of the chunk to be processed
+audio_chunk_dur: 0.16
+# Number of sil chunks (each is 0.04s) added at the end of the current audio data
+buffer_size: 8
+device: "cuda:0"
+
+# full_image mode
+use_full_image: False
+start_w: 650
+start_h: 150
+
+# path to DeepSpeech model checkpoint
+w2v_model_path: "./gstk2/model_dir/wav2vec2-large-xlsr-53-english"
+# path to audio encoder model checkpoint
+audio_enc_path: "gstk2/model_dir/A2M/audio_encoder.pth"
+# path to audio A2M model checkpoint
+a2m_model_path: "gstk2/model_dir/A2M/Audio2Flame.pth"
+# directory of the M2V model
+model_path: "./gstk2/model_dir/xinlu011_comb_sam"
+# path to the sil audio feature (in npy format)
+sil_feat_path: "./gstk/model_data/sil_feat.npy"
+# directory to the model data
+source_path: "./gstk2/model_data/"
+
+#postprocess
+post_process_fn: ./post_process/post.yaml
+# another character is xinlu011
+character: xinlu011
+bc: True
+
