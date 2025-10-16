@@ -1,4 +1,4 @@
-# PaiiGen Real-Time Virtual Being Demo
+# Real-Time Virtual Being Demo
 
 This is the codebase for our real-time virtual Being (VB) demo. It consists of three key components:
 
